@@ -1,0 +1,11 @@
+id,amount,is_fraud,category,card_type
+1,250.0,0,grocery,visa
+2,9999.99,1,electronics,mastercard
+3,45.0,0,grocery,visa
+4,8750.0,1,electronics,amex
+5,12.50,0,food,visa
+6,340.0,0,food,mastercard
+7,15000.0,1,electronics,amex
+8,78.0,0,grocery,mastercard
+9,4200.0,1,food,amex
+10,95.0,0,food,visa
